@@ -90,10 +90,7 @@ Feel free to fork this project and submit pull requests with improvements or add
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## Author
-[Your Name]
-- LinkedIn: [Your LinkedIn Profile]
-- Email: [Your Email]
-- Portfolio: [Your Portfolio Website]
+Rajendra Singh
 
 ## Acknowledgments
 - IPL dataset providers
